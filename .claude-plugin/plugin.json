@@ -1,0 +1,11 @@
+{
+  "name": "mount-everest",
+  "version": "0.1.0",
+  "description": "Animated Mount Everest theme: snow follows context fill, weather follows usage, light follows the time of day, with mountain ambience.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "sarveshhh-m"
+  },
+  "repository": "https://github.com/sarveshhh-m/mount-everest",
+  "license": "MIT"
+}

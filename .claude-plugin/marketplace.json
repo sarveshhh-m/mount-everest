@@ -1,0 +1,13 @@
+{
+  "name": "mount-everest",
+  "owner": {
+    "name": "sarveshhh-m"
+  },
+  "plugins": [
+    {
+      "name": "mount-everest",
+      "source": "./",
+      "description": "Animated Mount Everest theme: snow follows context fill, weather follows usage, light follows the time of day, with mountain ambience."
+    }
+  ]
+}
